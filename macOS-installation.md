@@ -1,5 +1,3 @@
-# macos installation
-
 `git clone https://github.com/siddesmedia/siddes`
 
 `cd siddes`
